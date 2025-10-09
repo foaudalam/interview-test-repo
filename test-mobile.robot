@@ -6,6 +6,7 @@ Suite Teardown  Open Application
 *** Variables ***
 ${REMOTE_URL}       http://127.0.0.1:4723/wd/hub
 ${PLATFORM_NAME}    Android
+${DEVICE_NAME}      emulator-5554
 ${APP_PACKAGE}      com.example.app
 ${APP_ACTIVITY}     com.client.InitActivity
 ${USERNAME}         testuser
@@ -15,7 +16,6 @@ ${PASSWORD}         123456
 Open Application
     Open Application    ${REMOTE_URL}
     ...    platformName=${PLATFORM_NAME}
-    ...    deviceName=${DEVICE_NAME}
     ...    appPackage=${APP_PACKAGE}
     ...    appActivity=${APP_ACTIVITY}
     ...    automationName=UiAutomator2
