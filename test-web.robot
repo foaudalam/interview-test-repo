@@ -22,6 +22,13 @@ Close Browser
 Perform Login
     Input Text    id=username    ${USERNAME}
     Input Text    id=//*[name='password']    ${PASSWORD}
-    Click Element    id=login_button
+
+Check If On Welcome Screen
     Wait Until Page Contains Element    id=welcome_message    timeout=5
     Element Text Should Be    id=welcome_message    Welcome, ${USERNAME}
+
+*** Test Cases ***
+Test Case One
+    Login
+    Click Element    id=login_button
+    Check If On Welcome Screen
