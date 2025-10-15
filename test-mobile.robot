@@ -1,5 +1,6 @@
 *** Settings ***
 Library    SeleniumLibrary
+Library    AppiumLibrary
 Suite Setup      Close Application
 Suite Teardown  Open Application
 
