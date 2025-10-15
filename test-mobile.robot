@@ -27,5 +27,10 @@ Close Application
 Perform Login
     Input Text    id=username    ${USERNAME}
     Input Text    id=//*[resource-id='password']    ${PASSWORD}
+    
+*** Test Cases ***
+Test Case 1
+    Perform Login
     Wait Until Page Contains Element    id=welcome_message    timeout=5
     Element Text Should Be    id=welcome_message    Welcome, ${USERNAME}
+    Logout
