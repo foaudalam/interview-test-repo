@@ -16,12 +16,10 @@ Open Browser
     Maximize Browser Window
     Wait Until Page Contains Element    id=username    timeout=5
 
-Close Browser
-    Close Browser
-
 Perform Login
     Input Text    id=username    ${USERNAME}
-    Input Text    id=//*[name='password']    ${PASSWORD}
+    Input Text    css=//*[name='password']    ${PASSWORD}
+    Click Element    id=login_button
 
 Check If On Welcome Screen
     Wait Until Page Contains Element    id=welcome_message    timeout=5
@@ -30,5 +28,5 @@ Check If On Welcome Screen
 *** Test Cases ***
 Test Case One
     Login
-    Click Element    id=login_button
     Check If On Welcome Screen
+    Close Browser
