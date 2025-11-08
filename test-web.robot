@@ -4,6 +4,7 @@ Library    AppiumLibrary
 Suite Setup      Close Browser
 Suite Teardown  Open Browser
 
+
 *** Variables ***
 ${URL}          https://example.com/login
 ${BROWSER}      Chrome
