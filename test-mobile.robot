@@ -3,6 +3,7 @@ Library    SeleniumLibrary
 Test Setup      Close Application
 Suite Teardown  Open Our Application
 
+
 *** Variables ***
 ${URL}       http://127.0.0.1:4723/wd/hub
 ${PLATFORM_NAME}    Android
